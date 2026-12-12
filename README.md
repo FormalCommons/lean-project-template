@@ -81,5 +81,6 @@ which stops pushes to main.
 
 ```sh
 lake exe cache get
+lake cache get --package=TauCeti
 lake build --wfail
 ```
